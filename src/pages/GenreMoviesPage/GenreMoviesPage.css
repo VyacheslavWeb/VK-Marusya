@@ -1,0 +1,69 @@
+.genre-movies-section {
+    padding: 64px 0 160px;
+}
+
+.genre-movies__back-link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    color: #fff;
+    margin-bottom: 64px;
+}
+
+.genre-movies__back-img {
+    width: 40px;
+    height: 40px;
+}
+
+.genre-movies__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(224px, 1fr));
+    grid-gap: 64px 40px;
+    margin-bottom: 64px;
+}
+
+.genre-movies__item-img {
+    border-radius: 16px;
+}
+
+.genre-movies__more-btn {
+    background-color: #67A5EB;
+    color: #fff;
+    padding: 16px 48px;
+    border-radius: 28px;
+    font-weight: 700;
+    line-height: 24px;
+    margin: 0 auto;
+    display: block;
+}
+
+@media (max-width: 720px) {
+    .genre-movies-section {
+        padding: 16px 0 40px;
+    }
+
+    .genre-movies__back-link {
+        gap: 8px;
+        margin-bottom: 40px;
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .genre-movies__back-img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .genre-movies__list {
+        grid-gap: 24px;
+        margin-bottom: 40px;
+    }
+
+    .genre-movies__more-btn {
+        width: 100%;
+        background-color: #6A5DC2;
+    }
+}
